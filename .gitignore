@@ -1,0 +1,13 @@
+# Ignore file yang gk dibutuhin cuy
+.vscode/
+CPP/Program/main.exe
+Python/Program/__pycache__/
+Python/main.pyc
+Java/Program/Breakfast.class
+Java/Program/Dessert.class
+Java/Program/Kopi.class
+Java/Program/Main.class
+Java/Program/Makanan.class
+Java/Program/Menu.class
+Java/Program/Minuman.class
+Java/Program/Teh.class
